@@ -1,0 +1,263 @@
+{
+  "acl-2.3.2.tar.xz": {
+    "algo": "sha256",
+    "checksum": "97203a72cae99ab89a067fe2210c1cbf052bc492b479eca7d226d9830883b0bd",
+    "uris": [
+      "https://download.savannah.nongnu.org/releases/acl/acl-2.3.2.tar.xz",
+      "https://sources.buildroot.net/acl/acl-2.3.2.tar.xz",
+      "https://sources.buildroot.net/acl-2.3.2.tar.xz"
+    ]
+  },
+  "armv7-eabihf--glibc--stable-2025.08-1.tar.xz": {
+    "algo": "sha256",
+    "checksum": "97d6fbaf19832002f3d6aa8fd31b2d29c1dc7b0752f4ae8ed35860fd33c1f9b4",
+    "uris": [
+      "https://toolchains.bootlin.com/downloads/releases/toolchains/armv7-eabihf/tarballs/armv7-eabihf--glibc--stable-2025.08-1.tar.xz",
+      "https://sources.buildroot.net/toolchain-external-bootlin/armv7-eabihf--glibc--stable-2025.08-1.tar.xz",
+      "https://sources.buildroot.net/armv7-eabihf--glibc--stable-2025.08-1.tar.xz"
+    ]
+  },
+  "attr-2.5.2.tar.xz": {
+    "algo": "sha256",
+    "checksum": "f2e97b0ab7ce293681ab701915766190d607a1dba7fae8a718138150b700a70b",
+    "uris": [
+      "http://download.savannah.gnu.org/releases/attr/attr-2.5.2.tar.xz",
+      "https://sources.buildroot.net/attr/attr-2.5.2.tar.xz",
+      "https://sources.buildroot.net/attr-2.5.2.tar.xz"
+    ]
+  },
+  "autoconf-2.72.tar.xz": {
+    "algo": "sha256",
+    "checksum": "ba885c1319578d6c94d46e9b0dceb4014caafe2490e437a0dbca3f270a223f5a",
+    "uris": [
+      "https://ftpmirror.gnu.org/autoconf/autoconf-2.72.tar.xz",
+      "https://sources.buildroot.net/autoconf/autoconf-2.72.tar.xz",
+      "https://sources.buildroot.net/autoconf-2.72.tar.xz"
+    ]
+  },
+  "autoconf-archive-2023.02.20.tar.xz": {
+    "algo": "sha256",
+    "checksum": "71d4048479ae28f1f5794619c3d72df9c01df49b1c628ef85fde37596dc31a33",
+    "uris": [
+      "https://ftpmirror.gnu.org/autoconf-archive/autoconf-archive-2023.02.20.tar.xz",
+      "https://sources.buildroot.net/autoconf-archive/autoconf-archive-2023.02.20.tar.xz",
+      "https://sources.buildroot.net/autoconf-archive-2023.02.20.tar.xz"
+    ]
+  },
+  "automake-1.16.5.tar.xz": {
+    "algo": "sha256",
+    "checksum": "f01d58cd6d9d77fbdca9eb4bbd5ead1988228fdb73d6f7a201f5f8d6b118b469",
+    "uris": [
+      "https://ftpmirror.gnu.org/automake/automake-1.16.5.tar.xz",
+      "https://sources.buildroot.net/automake/automake-1.16.5.tar.xz",
+      "https://sources.buildroot.net/automake-1.16.5.tar.xz"
+    ]
+  },
+  "bison-3.8.2.tar.xz": {
+    "algo": "sha256",
+    "checksum": "9bba0214ccf7f1079c5d59210045227bcf619519840ebfa80cd3849cff5a5bf2",
+    "uris": [
+      "https://ftpmirror.gnu.org/bison/bison-3.8.2.tar.xz",
+      "https://sources.buildroot.net/bison/bison-3.8.2.tar.xz",
+      "https://sources.buildroot.net/bison-3.8.2.tar.xz"
+    ]
+  },
+  "busybox-1.37.0.tar.bz2": {
+    "algo": "sha256",
+    "checksum": "3311dff32e746499f4df0d5df04d7eb396382d7e108bb9250e7b519b837043a4",
+    "uris": [
+      "https://www.busybox.net/downloads/busybox-1.37.0.tar.bz2",
+      "https://sources.buildroot.net/busybox/busybox-1.37.0.tar.bz2",
+      "https://sources.buildroot.net/busybox-1.37.0.tar.bz2"
+    ]
+  },
+  "confuse-3.3.tar.xz": {
+    "algo": "sha256",
+    "checksum": "1dd50a0320e135a55025b23fcdbb3f0a81913b6d0b0a9df8cc2fdf3b3dc67010",
+    "uris": [
+      "https://github.com/libconfuse/libconfuse/releases/download/v3.3/confuse-3.3.tar.xz",
+      "https://sources.buildroot.net/libconfuse/confuse-3.3.tar.xz",
+      "https://sources.buildroot.net/confuse-3.3.tar.xz"
+    ]
+  },
+  "dosfstools-4.2.tar.gz": {
+    "algo": "sha256",
+    "checksum": "64926eebf90092dca21b14259a5301b7b98e7b1943e8a201c7d726084809b527",
+    "uris": [
+      "https://github.com/dosfstools/dosfstools/releases/download/v4.2/dosfstools-4.2.tar.gz",
+      "https://sources.buildroot.net/dosfstools/dosfstools-4.2.tar.gz",
+      "https://sources.buildroot.net/dosfstools-4.2.tar.gz"
+    ]
+  },
+  "e2fsprogs-1.47.3.tar.xz": {
+    "algo": "sha256",
+    "checksum": "857e6ef800feaa2bb4578fbc810214be5d3c88b072ea53c5384733a965737329",
+    "uris": [
+      "https://cdn.kernel.org/pub/linux/kernel/people/tytso/e2fsprogs/v1.47.3/e2fsprogs-1.47.3.tar.xz",
+      "https://sources.buildroot.net/e2fsprogs/e2fsprogs-1.47.3.tar.xz",
+      "https://sources.buildroot.net/e2fsprogs-1.47.3.tar.xz"
+    ]
+  },
+  "fakeroot_1.37.1.2.orig.tar.gz": {
+    "algo": "sha256",
+    "checksum": "959496928c8a676ec8377f665ff6a19a707bfad693325f9cc4a4126642f53224",
+    "uris": [
+      "https://snapshot.debian.org/archive/debian/20250513T025019Z/pool/main/f/fakeroot/fakeroot_1.37.1.2.orig.tar.gz",
+      "https://sources.buildroot.net/fakeroot/fakeroot_1.37.1.2.orig.tar.gz",
+      "https://sources.buildroot.net/fakeroot_1.37.1.2.orig.tar.gz"
+    ]
+  },
+  "flex-2.6.4.tar.gz": {
+    "algo": "sha256",
+    "checksum": "e87aae032bf07c26f85ac0ed3250998c37621d95f8bd748b31f15b33c45ee995",
+    "uris": [
+      "https://github.com/westes/flex/files/981163/flex-2.6.4.tar.gz",
+      "https://sources.buildroot.net/flex/flex-2.6.4.tar.gz",
+      "https://sources.buildroot.net/flex-2.6.4.tar.gz"
+    ]
+  },
+  "genimage-19.tar.xz": {
+    "algo": "sha256",
+    "checksum": "7ec4fcb865662a8b2ff20284819044ffa84137bf3ca16fb749701291bc01f108",
+    "uris": [
+      "https://github.com/pengutronix/genimage/releases/download/v19/genimage-19.tar.xz",
+      "https://sources.buildroot.net/genimage/genimage-19.tar.xz",
+      "https://sources.buildroot.net/genimage-19.tar.xz"
+    ]
+  },
+  "gettext-0.22.4.tar.xz": {
+    "algo": "sha256",
+    "checksum": "29217f1816ee2e777fa9a01f9956a14139c0c23cc1b20368f06b2888e8a34116",
+    "uris": [
+      "https://ftpmirror.gnu.org/gettext/gettext-0.22.4.tar.xz",
+      "https://sources.buildroot.net/gettext-tiny/gettext-0.22.4.tar.xz",
+      "https://sources.buildroot.net/gettext-0.22.4.tar.xz"
+    ]
+  },
+  "gettext-tiny-0.3.2.tar.gz": {
+    "algo": "sha256",
+    "checksum": "29cc165e27e83d2bb3760118c2368eadab550830d962d758e51bd36eb860f383",
+    "uris": [
+      "https://github.com/sabotage-linux/gettext-tiny/archive/v0.3.2/gettext-tiny-0.3.2.tar.gz",
+      "https://sources.buildroot.net/gettext-tiny/gettext-tiny-0.3.2.tar.gz",
+      "https://sources.buildroot.net/gettext-tiny-0.3.2.tar.gz"
+    ]
+  },
+  "kmod-33.tar.xz": {
+    "algo": "sha256",
+    "checksum": "dc768b3155172091f56dc69430b5481f2d76ecd9ccb54ead8c2540dbcf5ea9bc",
+    "uris": [
+      "https://cdn.kernel.org/pub/linux/utils/kernel/kmod/kmod-33.tar.xz",
+      "https://sources.buildroot.net/kmod/kmod-33.tar.xz",
+      "https://sources.buildroot.net/kmod-33.tar.xz"
+    ]
+  },
+  "libtool-2.4.6.tar.xz": {
+    "algo": "sha256",
+    "checksum": "7c87a8c2c8c0fc9cd5019e402bed4292462d00a718a7cd5f11218153bf28b26f",
+    "uris": [
+      "https://ftpmirror.gnu.org/libtool/libtool-2.4.6.tar.xz",
+      "https://sources.buildroot.net/libtool/libtool-2.4.6.tar.xz",
+      "https://sources.buildroot.net/libtool-2.4.6.tar.xz"
+    ]
+  },
+  "linux-ac69f097e1fba94502cbd36278db204120a37943.tar.gz": {
+    "algo": "sha256",
+    "checksum": "afc44e2899a3c32a1b968272a5816e5c90bea346341153807553396621e65dde",
+    "uris": [
+      "https://github.com/raspberrypi/linux/archive/ac69f097e1fba94502cbd36278db204120a37943/linux-ac69f097e1fba94502cbd36278db204120a37943.tar.gz",
+      "https://sources.buildroot.net/linux/linux-ac69f097e1fba94502cbd36278db204120a37943.tar.gz",
+      "https://sources.buildroot.net/linux-ac69f097e1fba94502cbd36278db204120a37943.tar.gz"
+    ]
+  },
+  "lzip-1.25.tar.gz": {
+    "algo": "sha256",
+    "checksum": "09418a6d8fb83f5113f5bd856e09703df5d37bae0308c668d0f346e3d3f0a56f",
+    "uris": [
+      "http://download.savannah.gnu.org/releases/lzip/lzip-1.25.tar.gz",
+      "https://sources.buildroot.net/lzip/lzip-1.25.tar.gz",
+      "https://sources.buildroot.net/lzip-1.25.tar.gz"
+    ]
+  },
+  "m4-1.4.20.tar.xz": {
+    "algo": "sha256",
+    "checksum": "e236ea3a1ccf5f6c270b1c4bb60726f371fa49459a8eaaebc90b216b328daf2b",
+    "uris": [
+      "https://ftpmirror.gnu.org/m4/m4-1.4.20.tar.xz",
+      "https://sources.buildroot.net/m4/m4-1.4.20.tar.xz",
+      "https://sources.buildroot.net/m4-1.4.20.tar.xz"
+    ]
+  },
+  "mtools-4.0.48.tar.lz": {
+    "algo": "sha256",
+    "checksum": "7d57f14a2482dc4658e4b386180793ef50f0de89ee3a9a28f0a371630baac7c4",
+    "uris": [
+      "https://ftpmirror.gnu.org/mtools/mtools-4.0.48.tar.lz",
+      "https://sources.buildroot.net/mtools/mtools-4.0.48.tar.lz",
+      "https://sources.buildroot.net/mtools-4.0.48.tar.lz"
+    ]
+  },
+  "openssl-3.6.0.tar.gz": {
+    "algo": "sha256",
+    "checksum": "b6a5f44b7eb69e3fa35dbf15524405b44837a481d43d81daddde3ff21fcbb8e9",
+    "uris": [
+      "https://github.com/openssl/openssl/releases/download/openssl-3.6.0/openssl-3.6.0.tar.gz",
+      "https://sources.buildroot.net/libopenssl/openssl-3.6.0.tar.gz",
+      "https://sources.buildroot.net/openssl-3.6.0.tar.gz"
+    ]
+  },
+  "patchelf-0.13.tar.bz2": {
+    "algo": "sha256",
+    "checksum": "4c7ed4bcfc1a114d6286e4a0d3c1a90db147a4c3adda1814ee0eee0f9ee917ed",
+    "uris": [
+      "https://github.com/NixOS/patchelf/releases/download/0.13/patchelf-0.13.tar.bz2",
+      "https://sources.buildroot.net/patchelf/patchelf-0.13.tar.bz2",
+      "https://sources.buildroot.net/patchelf-0.13.tar.bz2"
+    ]
+  },
+  "pkgconf-2.3.0.tar.xz": {
+    "algo": "sha256",
+    "checksum": "3a9080ac51d03615e7c1910a0a2a8df08424892b5f13b0628a204d3fcce0ea8b",
+    "uris": [
+      "https://distfiles.ariadne.space/pkgconf/pkgconf-2.3.0.tar.xz",
+      "https://sources.buildroot.net/pkgconf/pkgconf-2.3.0.tar.xz",
+      "https://sources.buildroot.net/pkgconf-2.3.0.tar.xz"
+    ]
+  },
+  "rpi-firmware-95be71b8c0f63f03dc06dd0e4c2e5535e6fb4a93.tar.gz": {
+    "algo": "sha256",
+    "checksum": "6c1b017867c3a51e606859f1cd50df61b94af311577583b6b2a113d11131ee93",
+    "uris": [
+      "https://github.com/raspberrypi/firmware/archive/95be71b8c0f63f03dc06dd0e4c2e5535e6fb4a93/rpi-firmware-95be71b8c0f63f03dc06dd0e4c2e5535e6fb4a93.tar.gz",
+      "https://sources.buildroot.net/rpi-firmware/rpi-firmware-95be71b8c0f63f03dc06dd0e4c2e5535e6fb4a93.tar.gz",
+      "https://sources.buildroot.net/rpi-firmware-95be71b8c0f63f03dc06dd0e4c2e5535e6fb4a93.tar.gz"
+    ]
+  },
+  "util-linux-2.41.1.tar.xz": {
+    "algo": "sha256",
+    "checksum": "be9ad9a276f4305ab7dd2f5225c8be1ff54352f565ff4dede9628c1aaa7dec57",
+    "uris": [
+      "https://cdn.kernel.org/pub/linux/utils/util-linux/v2.41/util-linux-2.41.1.tar.xz",
+      "https://sources.buildroot.net/util-linux/util-linux-2.41.1.tar.xz",
+      "https://sources.buildroot.net/util-linux-2.41.1.tar.xz"
+    ]
+  },
+  "xz-5.8.1.tar.bz2": {
+    "algo": "sha256",
+    "checksum": "5965c692c4c8800cd4b33ce6d0f6ac9ac9d6ab227b17c512b6561bce4f08d47e",
+    "uris": [
+      "https://github.com/tukaani-project/xz/releases/download/v5.8.1/xz-5.8.1.tar.bz2",
+      "https://sources.buildroot.net/xz/xz-5.8.1.tar.bz2",
+      "https://sources.buildroot.net/xz-5.8.1.tar.bz2"
+    ]
+  },
+  "zlib-1.3.1.tar.xz": {
+    "algo": "sha256",
+    "checksum": "38ef96b8dfe510d42707d9c781877914792541133e1870841463bfa73f883e32",
+    "uris": [
+      "https://www.zlib.net/zlib-1.3.1.tar.xz",
+      "https://sources.buildroot.net/libzlib/zlib-1.3.1.tar.xz",
+      "https://sources.buildroot.net/zlib-1.3.1.tar.xz"
+    ]
+  }
+}
