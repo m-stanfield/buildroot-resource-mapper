@@ -1,0 +1,14 @@
+.direnv
+.github
+output/build
+..config.tmp
+.b4-config
+.checkpackageignore
+.clang-format
+.config
+.config.old
+.defconfig
+.editorconfig
+.flake8
+.gitlab-ci.yml
+.shellcheckrc
